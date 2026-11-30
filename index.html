@@ -1,53 +1,116 @@
-<div class="card">
+<!DOCTYPE html>
+<html lang="lo">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ວັດພູ ຈຳປາສັກ | ທ່ອງທ່ຽວລາວ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
 
-    <img src="wat-phou.jpg" alt="ວັດພູ ຈຳປາສັກ">
+<body>
 
-    <div class="card-info">
+    <!-- Navigation -->
+    <header>
+        <div class="logo">ວັດພູ</div>
 
-        <h3>ວັດພູ ຈຳປາສັກ</h3>
+        <nav>
+            <a href="#home">ໜ້າຫຼັກ</a>
+            <a href="#about">ປະຫວັດ</a>
+            <a href="#gallery">ຮູບພາບ</a>
+            <a href="#location">ທີ່ຕັ້ງ</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="subtitle">ຍິນດີຕ້ອນຮັບສູ່ຈຳປາສັກ</p>
+
+            <h1>ວັດພູ ຈຳປາສັກ</h1>
+
+            <p>
+                ສະຖານທີ່ມໍລະດົກທາງວັດທະນະທຳ
+                ແລະ ປະຫວັດສາດອັນຍາວນານ
+                ຂອງປະເທດລາວ
+            </p>
+
+            <a href="#about" class="btn">ສຳຫຼວດເພີ່ມເຕີມ</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+
+        <h2>ກ່ຽວກັບວັດພູ</h2>
+
+        <div class="about-content">
+
+            <img src="images/wat-phou.jpg" alt="ວັດພູ ຈຳປາສັກ">
+
+            <div>
+                <h3>ມໍລະດົກທາງປະຫວັດສາດ</h3>
+
+                <p>
+                    ວັດພູ ຕັ້ງຢູ່ແຂວງຈຳປາສັກ
+                    ປະເທດລາວ ເປັນສະຖານທີ່
+                    ທາງປະຫວັດສາດທີ່ມີຄວາມສຳຄັນ
+                    ແລະ ມີສະຖາປັດຕະຍະກຳ
+                    ອັນງົດງາມ.
+                </p>
+
+                <p>
+                    ວັດພູໄດ້ຮັບການຂຶ້ນທະບຽນ
+                    ເປັນມໍລະດົກໂລກຂອງ UNESCO
+                    ໃນປີ 2001.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+
+        <h2>ຮູບພາບຄວາມງາມຂອງວັດພູ</h2>
+
+        <div class="gallery-container">
+
+            <img src="images/wat-phou.jpg" alt="ພາບວັດພູ 1">
+
+            <img src="images/wat-phou-2.jpg" alt="ພາບວັດພູ 2">
+
+            <img src="images/wat-phou-3.jpg" alt="ພາບວັດພູ 3">
+
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="location" id="location">
+
+        <h2>ທີ່ຕັ້ງຂອງວັດພູ</h2>
 
         <p>
-            ວັດພູເປັນສະຖານທີ່ບູຮານ
-            ທີ່ມີຄວາມສຳຄັນທາງປະຫວັດສາດ
-            ແລະເປັນມໍລະດົກໂລກ.
+            ບ້ານມະໂນລຳປະຈັນ
+            ເມືອງຈຳປາສັກ
+            ແຂວງຈຳປາສັກ
+            ປະເທດລາວ
         </p>
 
-        <button onclick="showInfo('ວັດພູ ຈຳປາສັກ')">
-            ສຳຫຼວດເພີ່ມເຕີມ →
-        </button>
+        <a
+            href="https://www.google.com/maps/search/?api=1&query=Wat+Phou+Champasak+Laos"
+            target="_blank"
+            class="btn">
+            ເບິ່ງຕຳແໜ່ງ GPS
+        </a>
 
-    </div>
+    </section>
 
-</div>
-<div class="card">
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 ວັດພູ ຈຳປາສັກ | ສະຖານທີ່ທ່ອງທ່ຽວລາວ</p>
+    </footer>
 
-    <img src="images/wat-phou.jpg"
-         alt="ວັດພູ">
+    <script src="script.js"></script>
 
-    <div class="card-info">
-
-        <h3>ວັດພູ ຈຳປາສັກ</h3>
-
-        <p>
-            ສະຖານທີ່ບູຮານທີ່ສວຍງາມ
-            ຂອງແຂວງຈຳປາສັກ.
-        </p>
-
-        <button onclick="getDirections('Wat Phou, Champasak, Laos')">
-            <span>📍</span>
-            ນຳທາງ GPS
-        </button>
-
-    </div>
-
-</div>
-https://maps.app.goo.gl/F9pD4z6JfSSXjEzw6?g_st=ac
-<div class="gallery">
-
-    <img src="images/wat-phou.jpg" alt="ວັດພູ">
-
-    <img src="images/wat-phou-2.jpg" alt="ວິວວັດພູ">
-
-    <img src="images/wat-phou-3.jpg" alt="ທິວທັດວັດພູ">
-
-</div>
+</body>
+</html>
