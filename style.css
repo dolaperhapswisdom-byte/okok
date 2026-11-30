@@ -1,0 +1,199 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f8faf9;
+    color: #222;
+}
+
+/* HEADER */
+header {
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 8%;
+    background: white;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #169b78;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 30px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #169b78;
+}
+
+/* HOME */
+.hero {
+    height: 580px;
+    background:
+    linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.45)),
+    url("https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1600");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 8%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.subtitle {
+    color: #169b78;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 65px;
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 15px 30px;
+    background: #169b78;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background: #10775c;
+}
+
+/* DESTINATIONS */
+.destinations {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.destinations h2,
+.about h2 {
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: left;
+    box-shadow: 0 5px 20px #00000012;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.card-info {
+    padding: 22px;
+}
+
+.card-info h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.card-info p {
+    color: #777;
+    margin-bottom: 18px;
+    line-height: 1.7;
+}
+
+.card-info button {
+    background: #169b78;
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.card-info button:hover {
+    background: #10775c;
+}
+
+/* ABOUT */
+.about {
+    text-align: center;
+    padding: 70px 15%;
+    background: #eaf5f1;
+}
+
+.about p {
+    line-height: 1.8;
+    color: #666;
+}
+
+/* FOOTER */
+footer {
+    background: #172b27;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+
+    header {
+        padding: 0 4%;
+    }
+
+    nav a {
+        margin-left: 10px;
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
